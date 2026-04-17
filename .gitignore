@@ -1,0 +1,30 @@
+node_modules/
+output/
+inspections/
+npm-debug.log*
+
+# Browser profiles
+profile/
+profile-playwright/
+profile-playwright-chromium/
+profile-playwright-firefox/
+
+# Secrets & keys
+*.pem
+
+# Upstream reference site
+upstream-site/
+
+# Dev/deploy scripts
+deploy.sh
+userdata.sh
+
+# Scratch files
+analytics-dashboard.html
+og-template.html
+screenshot.png
+Screenshot*.png
+Screenshot*.jpg
+
+# macOS
+.DS_Store

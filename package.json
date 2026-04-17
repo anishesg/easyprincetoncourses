@@ -1,0 +1,29 @@
+{
+  "name": "princetoncourses-scraper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Login-aware Playwright scraper for PrincetonCourses",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "scrape": "node src/scrape.js",
+    "inspect": "node src/scrape.js --inspect-current",
+    "scrape:sample": "node src/scrape.js --max-courses=10 --search-concurrency=2 --course-concurrency=3",
+    "tag": "node src/tag-courses.js",
+    "tag:sample": "node src/tag-courses.js --max-courses=20 --concurrency=2",
+    "dashboard": "node src/build-dashboard.js",
+    "serve": "node src/serve-dashboard.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.89.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1030.0",
+    "better-sqlite3": "^12.9.0",
+    "cookie-parser": "^1.4.7",
+    "ejs": "^5.0.2",
+    "express": "^5.2.1",
+    "playwright": "^1.59.1"
+  }
+}
